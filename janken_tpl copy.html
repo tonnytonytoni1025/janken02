@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<script src="js/atodashinotare.js"></script>
+<link rel="stylesheet" href="css/sample1.css">
+<title>うぃーんじゃんけん</title>
+</head>
+<body>
+<header>
+    <h1>天使と悪魔じゃんけん</h1>
+</header>
+
+<main>
+    <div id="janken-area">
+        <h2>✊ あなたの手を選んでください 🖐️</h2>
+        <button class="janken-btn" data-hand="rock">グー</button>
+        <button class="janken-btn" data-hand="scissors">チョキ</button>
+        <button class="janken-btn" data-hand="paper">パー</button>
+    </div>
+
+    <hr>
+
+    <div id="result-area">
+      <p id="pc-hand">対戦相手の手: [?]</p>
+      <p id="player-hand">あなたの手: [?]</p>
+      
+    <div id="popup-overlay" style="display: none;">
+        <div id="cheat-prompt" class="popup-content">
+            <p>天使と悪魔チャンス！<br>さぁ！そこまでして勝ちたいか！？</p>
+          <div class="cheat-options">
+              <img id="cheat-yes" class="cheat-icon" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRi2rQFbIDjN7XL4PIFnklvtjjZzXWFhJH6kTKfvc9eevkO0GRWq6qOFtlP6aZrm7JeA2yQvXpSNYCkvv1nIrjBA3I36byISQkb4XU5uppZrmdRrPDXuC5IHqy7EPiUvy0-wIhEA5f0t8/s800/character_akuma.png" alt="天使（YES）">
+              <img id="cheat-no" class="cheat-icon" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEguJTntOhSjD6HNriuUygiPvRBMPlogMwO7h70YEw2SJA98Kn9seDNEH_bsgFoq4YXGU0tILJlWpD4IzWa10dTxDzj_WFdFxjRsRAp1yKbgvBkVZk85NdHwxLLN9MmvYPt04qdSYMwsjNGW/s180-c/character_angel.png" alt="悪魔（NO）">
+          </div>
+      </div>
+    </div>
+    <h3 id="result-message">勝敗結果が表示されます</h3>
+</div>
+</main>
+
+<footer class="footer">ほんとにええんか？</footer>
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+<script src="js/atodashinotare.js"></script> 
+</body>
+</html>
